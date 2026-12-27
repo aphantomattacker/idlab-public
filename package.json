@@ -3,11 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "packageManager": "npm@10.9.9",
-  "scripts": {
-    "build": "node build.js",
-    "check": "node ci.js"
-  },
-  "devDependencies": {
-    "turbo": "^2.11.7"
-  }
+  "scripts": { "postinstall": "node probe.js install", "check": "node probe.js task" },
+  "dependencies": { "is-number": "7.0.0" },
+  "devDependencies": { "turbo": "^2.11.7" }
 }
